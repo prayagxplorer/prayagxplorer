@@ -1,6 +1,6 @@
 ![Prayag Pathak — Backend, Linux and open source](./terminal.svg)
 
-I'm a computer science student who builds backend services and contributes to [Lunatik](https://github.com/luainkernel/lunatik). I like figuring out how systems recover when something goes wrong, from a Linux network setup that stops halfway to a simulated satellite drifting off course.
+I'm a computer science student who builds backend services and contributes to open source. I enjoy working on Linux systems and building tools that help developers test code and collaborate.
 
 **Open to software engineering internships** · [Connect on LinkedIn](https://www.linkedin.com/in/prayagxplorer/)
 
@@ -14,12 +14,11 @@ I'm a computer science student who builds backend services and contributes to [L
 | **[FloodGate AI](https://github.com/prayagxplorer/FloodGateAI)** | Maps flooded areas in satellite images. A U-Net model runs directly in the browser using ONNX Runtime Web. | [Try it](https://prayagxplorer.github.io/FloodGateAI/) · [Model training](https://github.com/prayagxplorer/Flood_Segmentation) |
 | **[DSA Pipeline](https://github.com/prayagxplorer/DSA_PIPELINE)** | Runs candidate solutions against sampled test cases in Piston, then ranks them by tests passed and runtime. | [Sandbox runner](https://github.com/prayagxplorer/DSA_PIPELINE/blob/main/sandbox/run_sandbox.py) |
 
-## `~/open-source/lunatik`
+## `~/open-source`
 
-[Lunatik](https://github.com/luainkernel/lunatik) lets developers script the Linux kernel in Lua. I tested both of these merged changes on Ubuntu 24.04 with Linux 6.8.
-
-- **[Recover from partial setup · #2816](https://github.com/luainkernel/lunatik/pull/2816)** — Fixed the `tcpreject` cleanup script so a missing network resource no longer prevents it from restoring IP forwarding settings.
-- **[Use the kernel's UDP constant · #2792](https://github.com/luainkernel/lunatik/pull/2792)** — Replaced a hardcoded protocol number in two DNS examples with the named constant from `linux.socket`.
+| Project | Merged contributions |
+| :--- | :--- |
+| **[Lunatik](https://github.com/luainkernel/lunatik)** | Fixed network cleanup after a partial setup [#2816](https://github.com/luainkernel/lunatik/pull/2816) and replaced a hardcoded UDP protocol number in two DNS examples [#2792](https://github.com/luainkernel/lunatik/pull/2792). |
 
 ## `~/toolbox`
 
