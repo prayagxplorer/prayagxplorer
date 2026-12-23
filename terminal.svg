@@ -30,8 +30,8 @@
     <g font-family="ui-monospace, 'DejaVu Sans Mono', monospace">
       <text x="36" y="54" font-size="23" fill="#dee8f6"><tspan fill="#74efc4" font-weight="bold">prayag@linux</tspan><tspan fill="#84c7ff">:~</tspan>$ whoami</text>
       <text x="33" y="120" font-size="54" font-weight="bold" letter-spacing="-2" fill="#f1f7ff">Prayag Pathak</text>
-      <text x="36" y="171" font-size="22" fill="#b5cfe6">Backend · Linux · Open source</text>
-      <rect x="431" y="150" width="12" height="24" fill="#74efc4"/>
+      <text x="36" y="171" font-size="22" fill="#b5cfe6">Backend · AI · Linux · Open source</text>
+      <rect x="497" y="150" width="12" height="24" fill="#74efc4"/>
     </g>
     <rect x=".75" y=".75" width="898.5" height="208.5" rx="14" stroke="#345066" stroke-width="1.5" fill="none"/>
   </g>
