@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-labelledby="title desc">
+  <title id="title">Prayag Pathak</title>
+  <desc id="desc">Linux terminal with a whoami prompt and a wireframe globe with satellite orbits.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#090f1a"/><stop offset="1" stop-color="#11253a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#85c7ef" opacity=".22"/>
+    </pattern>
+    <clipPath id="shell"><rect width="900" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#shell)">
+    <rect width="900" height="210" fill="url(#bg)"/>
+    <rect x="520" y="0" width="380" height="210" fill="url(#grid)"/>
+    <g transform="translate(734 108) rotate(-18)" fill="none">
+      <ellipse rx="139" ry="34" stroke="#79decd" stroke-width="1.6"/>
+      <ellipse rx="120" ry="48" transform="rotate(55)" stroke="#70aeee" stroke-dasharray="5 5"/>
+      <g stroke="#568eaf" stroke-width="1.2">
+        <circle r="67" fill="#0d2336" stroke="#87d5eb" stroke-width="1.8"/>
+        <ellipse rx="50" ry="67"/><ellipse rx="23" ry="67"/>
+        <ellipse rx="67" ry="16"/><ellipse rx="58" ry="12" cy="-33"/><ellipse rx="58" ry="12" cy="33"/>
+        <path d="M-67 0H67 M0 -67V67"/>
+      </g>
+      <path d="M-139 0a139 34 0 0 0 278 0" stroke="#76f2cb" stroke-width="2.6"/>
+      <circle cx="108" cy="21.4" r="12" fill="#6afad2" opacity=".17"/>
+      <circle cx="108" cy="21.4" r="5" fill="#adffe3"/>
+      <circle cx="-108" cy="-21.4" r="3.2" fill="#a8def5"/>
+    </g>
+    <g font-family="ui-monospace, 'DejaVu Sans Mono', monospace">
+      <text x="36" y="54" font-size="23" fill="#dee8f6"><tspan fill="#74efc4" font-weight="bold">prayag@linux</tspan><tspan fill="#84c7ff">:~</tspan>$ whoami</text>
+      <text x="33" y="120" font-size="54" font-weight="bold" letter-spacing="-2" fill="#f1f7ff">Prayag Pathak</text>
+      <text x="36" y="171" font-size="22" fill="#b5cfe6">Backend · Linux · Open source</text>
+      <rect x="431" y="150" width="12" height="24" fill="#74efc4"/>
+    </g>
+    <rect x=".75" y=".75" width="898.5" height="208.5" rx="14" stroke="#345066" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>
