@@ -1,4 +1,4 @@
-![Prayag Pathak — Backend, AI, Linux and open source](./terminal.svg)
+![Prayag Pathak — Backend, AI, Linux and open source](./terminal.svg?v=2)
 
 I'm a computer science student who builds backend services and contributes to open source. I'm interested in Linux and applied AI, especially computer vision and tools that help developers work with code.
 
